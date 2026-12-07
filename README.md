@@ -1,24 +1,21 @@
-
-
 > [!IMPORTANT]
-> **Corporate Earnings** is no longer actively maintained. Due to breaking changes in browser APIs and financial data structures, this extension may experience significant lag or data inaccuracies.
+> **Corporate Earnings** is no longer maintained. Browser API and data format changes mean it may load slowly or show wrong numbers.
 
-## EarningSpike — the rebuild
+## EarningSpike
 
-I rebuilt this from scratch as a full research tool for active traders. 
-If you used this extension for earnings research, EarningSpike is built 
-for the same job — episodic pivots, breakout setups, momentum trades 
-around earnings.
+I rebuilt this from scratch as a full research tool for active traders. If you used this extension for earnings research, EarningSpike does the same job: episodic pivots, breakout setups and momentum trades around earnings.
 
-What's actually different:
-- 7,000+ tickers tracked, 2 years of forward estimates
-- Insider buying/selling and institutional position changes
-- AI-summarized earnings calls (read every call in 30 seconds)
-- Screener with earnings momentum signals built in
+What's new:
+- 7,000+ tickers, 2 years of forward estimates
+- Insider buying and selling, institutional position changes
+- AI summaries of earnings calls
+- Screener with earnings momentum signals
 - Analyst revisions and price target changes
-- Earnings Calendar
+- Earnings calendar
 
 Free to try, no credit card required.
+
+**GitHub users:** code `GITHUB20` takes 20% off your first payment.
 
 → [earningspike.com](https://earningspike.com?ref=github-extension)
 
